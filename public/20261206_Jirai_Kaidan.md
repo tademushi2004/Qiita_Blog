@@ -7,7 +7,7 @@ tags:
   - vite
   - 個人開発
 private: true
-updated_at: '2026-12-09T21:37:08+09:00'
+updated_at: '2026-12-09T21:43:38+09:00'
 id: e2ea6fb49fcdc40e4cdb
 organization_url_name: null
 slide: false
