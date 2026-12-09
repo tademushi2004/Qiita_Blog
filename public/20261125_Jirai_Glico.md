@@ -495,7 +495,7 @@ agreed_posting_campaign_term: false
 
 - ゲーム：[地雷かいだん](https://tademushi2004.github.io/jirai-kaidan/)
 - 計算のコード：[tademushi2004/jirai-glico-analysis](https://github.com/tademushi2004/jirai-glico-analysis)
-- ゲームの作り方：[動くだけのゲームを、遊べるゲームにする：Claude Codeと作った「地雷かいだん」](12/18の記事URL)
+- ゲームの作り方：[動くだけのゲームを、遊べるゲームにする：Claude Codeと作った「地雷かいだん」](https://qiita.com/tademushi/items/e2ea6fb49fcdc40e4cdb)
 
 > **免責事項**
 > この記事は、『地雷グリコ』のファンによる非公式の分析です。原作の著者・出版社とは関係ありません。計算は筆者が作ったモデルによるもので、原作の展開や、実際の勝敗を保証するものではありません。
