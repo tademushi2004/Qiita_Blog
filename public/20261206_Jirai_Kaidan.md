@@ -6,7 +6,7 @@ tags:
   - TypeScript
   - vite
   - 個人開発
-private: true
+private: false
 updated_at: '2026-12-09T21:43:38+09:00'
 id: e2ea6fb49fcdc40e4cdb
 organization_url_name: null
