@@ -608,7 +608,7 @@ styles/ の設定を合わせて、報告書のひな形から1つ試しにPDF�
 
 https://github.com/tademushi2004/quarto-thesis-template
 
-Gitの使い方は、[Gitの記事](URL)で詳しく書いています。<!-- TODO：Git記事のURL -->
+Gitの使い方は、[Gitの記事](https://qiita.com/tademushi/items/d068ef8d3c30e3e4c75b)で詳しく書いています。
 
 最後までお読みいただきありがとうございました。
 

@@ -436,9 +436,7 @@ Gitのコマンドは暗記していません。「昨日の版に戻したい�
 
 ### レポート・論文
 
-レポートや論文のような長い文章も、Gitと相性がよいです。筆者は[卒業論文もQuartoとGitで管理](URL)しており、指導教員の指摘を反映する作業が楽になりました。
-
-<!-- TODO: 美文書記事（20261210_quarto-thesis-workflow.md）を限定共有したら、上の (URL) を https://qiita.com/tademushi/items/記事ID に差し替える -->
+レポートや論文のような長い文章も、Gitと相性がよいです。筆者は[卒業論文もQuartoとGitで管理](https://qiita.com/tademushi/items/e7abd888ec41efb8d657)しており、指導教員の指摘を反映する作業が楽になりました。
 
 ## 4. Gitが得意なもの・苦手なもの
 
