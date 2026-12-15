@@ -1,17 +1,19 @@
 ---
-title: '原稿をGitで管理したら、推敲が怖くなくなった話。｜テキストのバージョン管理入門'
+title: 原稿をGitで管理したら、推敲が怖くなくなった話。｜テキストのバージョン管理入門
 tags:
-  - 'Git'
-  - 'GitHub'
-  - 'VSCode'
-  - '初心者'
-  - '小説'
+  - Git
+  - GitHub
+  - VSCode
+  - 初心者
+  - 小説
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-16T00:08:44+09:00'
+id: d068ef8d3c30e3e4c75b
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 > Git/GitHubは、文章の変更履歴を記録し、失わないための道具です。初心者に向けて、その基本と使い方を紹介します。
 

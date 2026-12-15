@@ -7,11 +7,13 @@ tags:
   - Claude
   - 卒業研究
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-16T00:08:44+09:00'
+id: e7abd888ec41efb8d657
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 > 週報から卒論まで、卒業研究の提出物を1つのQuartoリポジトリとGitHubで一元管理し、Claudeと作る方法です。
 
